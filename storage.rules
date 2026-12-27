@@ -3,7 +3,8 @@ service firebase.storage {
   match /b/{bucket}/o {
     match /products/{productId}/{image} {
       allow read: if true;
-      allow create, update, delete: if request.auth != null;
+      allow create, update, delete: if request.auth != null
+        && request.auth.token.email == "mazen.alnhare@gmail.com";
     }
   }
 }
