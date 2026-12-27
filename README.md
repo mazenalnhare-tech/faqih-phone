@@ -4,6 +4,8 @@
 
 ## تنزيل التطبيق
 
+[افتح صفحة التنزيل والباركود](https://mazenalnhare-tech.github.io/faqih-phone/)
+
 [تنزيل APK لنظام Android](https://github.com/mazenalnhare-tech/faqih-phone/releases/latest/download/faqih-phone.apk)
 
 امسح الباركود بالكاميرا لفتح رابط التنزيل:
