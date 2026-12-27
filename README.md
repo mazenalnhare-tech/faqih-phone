@@ -1,2 +1,20 @@
-# faqih-phone
-Public download page and APK releases for the Alfaqih Phone Android app.
+# الفقيه فون
+
+متجر الجوالات والإكسسوارات — تطوير مازن النهاري.
+
+## تنزيل التطبيق
+
+[تنزيل APK لنظام Android](https://github.com/mazenalnhare-tech/faqih-phone/releases/latest/download/faqih-phone.apk)
+
+امسح الباركود بالكاميرا لفتح رابط التنزيل:
+
+![باركود تنزيل الفقيه فون](./download-qr.png)
+
+## خدمة العملاء
+
+- [776430171](tel:776430171)
+- [775037430](tel:775037430)
+
+## ملاحظة حول المنتجات
+
+المنتجات التي يضيفها المالك محفوظة محليًا على هاتفه ولا تتزامن مع نسخ التطبيق لدى العملاء.
